@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cc-paper-network"
+version = "0.1.0"
+description = "Build an Obsidian vault of HEP paper citation networks from an InspireHEP seed."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "requests>=2.31",
+]
+
+[project.scripts]
+cc-paper-network = "cc_paper_network.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
